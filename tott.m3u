@@ -53,25 +53,25 @@ http://38.68.134.81:14049
 
 #EXTINF:-1 tvg-id="ESPN.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/espn-lam.png", ESPN 1 CO
 #EXTVLCOPT:network-caching=1000
-http://45.70.168.162:80/play/a00g/index.m3u8
+http://45.188.229.33:8000/play/a1ac/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.2.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/espn-lam.png", ESPN 2 CO
 #EXTVLCOPT:network-caching=1000
-http://45.70.168.162:80/play/a00f/index.m3u8
+http://45.188.229.33:8000/play/a1jq/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.3.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/espn-lam.png", ESPN 3 CO
 #EXTVLCOPT:network-caching=1000
-http://45.70.168.162:80/play/a017/index.m3u8
+http://45.188.229.33:8000/play/a1ad/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.4.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/espn-lam.png", ESPN 4 CO
 #EXTVLCOPT:network-caching=1000
-http://45.70.168.162:80/play/a00m/index.m3u8
+http://45.188.229.33:8000/play/a1dg/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.5.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/espn-lam.png", ESPN 5 CO
 #EXTVLCOPT:network-caching=1000
-http://45.70.168.162:80/play/a00e/index.m3u8
+http://45.188.229.33:8000/play/a12n/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.6.HD.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/espn-lam.png", ESPN 6 CO
 #EXTVLCOPT:network-caching=1000
-http://45.70.168.162:80/play/a00j/index.m3u8
+http://45.188.229.33:8000/play/a12h/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.7.HD.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/espn-lam.png", ESPN 7 CO
 #EXTVLCOPT:network-caching=1000
-http://45.70.168.162:80/play/a00i/index.m3u8
+http://45.188.229.33:8000/play/a1j0/index.m3u8
 
 #EXTINF:0 tvg-id="ESPN.1.nl" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/espn-lam.png",ESPN 1 HD NL
 http://line.tvdsz.cc:80/play/live.php?mac=A0:BB:3E:7F:CD:D7&stream=639296&extension=m3u8&play_token=12ZBUJA2uF
